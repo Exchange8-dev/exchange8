@@ -1,6 +1,6 @@
 # exchange8/ - Exchange Vertical Group
 
-> Secure Post-Quantum-Safe Securities Exchange Platform That Heals and Scales Itself.
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Securities Exchange
 
 > Group-level design document for the Exchange vertical. Service-level
 > design docs live in each repo (`exchange8-*/DESIGN.md`). The repository-split

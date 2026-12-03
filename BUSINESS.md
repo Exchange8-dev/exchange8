@@ -1,6 +1,6 @@
 # exchange8/ - Exchange Vertical Group
 
-> Secure Post-Quantum-Safe Securities Exchange Platform That Heals and Scales Itself.
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Securities Exchange
 
 > Business requirements & functionality of the Exchange vertical at the
 > GROUP level. Service-level BUSINESS docs live in each repo.
