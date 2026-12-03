@@ -35,7 +35,7 @@ Design phase complete (2026-08-29). Implementation in progress - see
 
 ## Website
 
-The public website at **exchange8.dev** lives in the sibling
+The public website at **[exchange8.dev](https://exchange8.dev)** lives in the sibling
 `exchange8-site` repo - Docusaurus v3 on `@sentin8/site-engine`, with
 product/app/SDK pages and a Reference section harvested at build time
 from these repositories (program design:
