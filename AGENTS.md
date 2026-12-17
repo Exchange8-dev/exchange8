@@ -11,7 +11,7 @@
 - Domain unit: **vertical**. GitHub org: `Exchange8-dev`.
 - Group version: `VERSION` = `1.0.0`.
 - Platform facade: `sentin8` git tag `sdk-v1.0.6`. Group facade:
-  `exchange8-sdk`, current tag `exchange8-v1.0.1`.
+  `exchange8-sdk`, current tag `exchange8-v1.0.2`.
 - Registry: `catalog.json` (group root).
 
 ## Repository map
@@ -32,7 +32,7 @@ scope today).
   `test-openapi`, `clean`, `enroll`, `status`, `start`, `stop`.
 - Compile only via make targets; stamped builds; no direct `cargo` calls.
 - Dependencies: `sentin8` git tag `sdk-v1.0.6`, `exchange8` git tag
-  `exchange8-v1.0.1` - tags only.
+  `exchange8-v1.0.2` - tags only.
 - Per-service PostgreSQL role (`exchange8_{service}_service`, database
   `exchange8`), `bypass_rls: false`.
 
